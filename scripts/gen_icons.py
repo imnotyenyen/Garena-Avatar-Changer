@@ -15,8 +15,8 @@ FOREGROUND = (
     ROOT / "android" / "app" / "src" / "main" / "res" / "drawable-xxxhdpi"
     / "ic_launcher_foreground.png"
 )
-ICON_BACKGROUND = (232, 137, 74, 255)  # #E8894A
-BACKDROP = (220, 122, 62, 255)  # slightly darker orange
+ICON_BACKGROUND = (231, 221, 247, 255)  # #E8894A
+BACKDROP = (200, 181, 234, 255)  # slightly darker orange
 
 
 def main() -> None:
