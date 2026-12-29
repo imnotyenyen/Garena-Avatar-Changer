@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Garena Avatar</string>
+    <string name="hero_eyebrow">AVATAR STUDIO</string>
+    <string name="hero_title">Garena Avatar</string>
+    <string name="hero_subtitle">Đổi ảnh đại diện Garena. Gọn nhẹ, không cần cài thêm gì.</string>
+    <string name="hero_avatar_description">Ảnh đại diện của ứng dụng</string>
+
+    <string name="section_avatar">Ảnh đại diện</string>
+    <string name="section_account">Tài khoản Garena</string>
+    <string name="avatar_empty_title">Chưa có ảnh</string>
+    <string name="avatar_ready_title">Ảnh đã sẵn sàng</string>
+    <string name="avatar_loading_title">Đang xử lý ảnh…</string>
+    <string name="avatar_empty_hint">JPG, PNG hoặc WEBP · tối đa 32 MB</string>
+    <string name="avatar_ready_hint">512 × 512 px · Tự động căn giữa</string>
+    <string name="avatar_loading_hint">Tự động căn giữa và tối ưu kích thước</string>
+    <string name="action_choose_photo">Chọn ảnh</string>
+    <string name="action_change_photo">Đổi ảnh</string>
+    <string name="avatar_preview_description_empty">Chọn ảnh đại diện</string>
+    <string name="avatar_preview_description_ready">Đổi ảnh đại diện</string>
+
+    <string name="field_account_label">Tài khoản</string>
+    <string name="field_password_label">Mật khẩu</string>
+    <string name="password_show">Hiện mật khẩu</string>
+    <string name="password_hide">Ẩn mật khẩu</string>
+    <string name="action_submit">Đổi avatar</string>
+    <string name="action_submitting">Đang xử lý…</string>
+    <string name="privacy_note">Không lưu mật khẩu · Kết nối trực tiếp đến Garena</string>
+    <string name="source_link">Mã nguồn mở trên GitHub</string>
+    <string name="footer_version">Rust core 1.0.0 · Giao thức Garena 1.0</string>
+
+    <string name="captcha_title">Xác minh Garena</string>
+    <string name="captcha_summary">Garena yêu cầu mã xác minh. Nhập mã trong ảnh để tiếp tục.</string>
+    <string name="captcha_image_description">Ảnh mã xác minh Garena</string>
+    <string name="captcha_input_label">Mã xác minh</string>
+    <string name="captcha_retrying">Đang xác minh…</string>
+    <string name="action_cancel">Hủy</string>
+    <string name="action_verify">Xác minh</string>
+
+    <string name="success_title">Đã đổi avatar!</string>
+    <string name="success_summary">Garena đã nhận ảnh mới. Mở Garena và tải lại trang cá nhân để xem thay đổi.</string>
+    <string name="success_password_cleared">Mật khẩu đã được xoá khỏi màn hình.</string>
+    <string name="action_done">Xong</string>
+    <string name="success_preview_description">Ảnh đại diện mới</string>
+
+    <string name="err_invalid_argument">Thiếu thông tin. Vui lòng nhập đầy đủ tài khoản, mật khẩu và chọn ảnh.</string>
+    <string name="err_login_rejected">Tài khoản hoặc mật khẩu không đúng. Vui lòng kiểm tra lại.</string>
+    <string name="err_network">Không kết nối được đến Garena. Kiểm tra mạng và thử lại.</string>
+    <string name="err_server">Garena đang gặp sự cố. Vui lòng thử lại sau ít phút.</string>
+    <string name="err_http">Không thể tải ảnh lên Garena. Vui lòng thử lại.</string>
+    <string name="err_invalid_image">Ảnh không hợp lệ. Hãy chọn ảnh JPG, PNG hoặc WEBP khác.</string>
+    <string name="err_image_too_large">Ảnh quá lớn. Hãy chọn ảnh dưới 32 MB hoặc ảnh có độ phân giải thấp hơn.</string>
+    <string name="err_unsupported_format">Định dạng ảnh chưa được hỗ trợ. Hãy chọn JPG, PNG hoặc WEBP.</string>
+    <string name="err_invalid_state">Phiên đổi avatar đã hết hạn. Vui lòng thử lại.</string>
+    <string name="err_integrity">Dữ liệu từ Garena không hợp lệ. Vui lòng thử lại.</string>
+    <string name="err_captcha_fetch">Không tải được mã xác minh từ Garena. Vui lòng thử lại.</string>
+    <string name="err_captcha_required">Garena yêu cầu xác minh lại. Vui lòng thử lại.</string>
+    <string name="err_internal">Không thể đổi avatar lúc này. Vui lòng thử lại.</string>
+    <string name="err_not_logged_in">Phiên đăng nhập chưa sẵn sàng. Vui lòng thử lại.</string>
+    <string name="err_image_loading">Không đọc được ảnh này. Hãy thử một ảnh khác.</string>
+    <string name="err_image_unreadable">Không thể đọc tệp ảnh đã chọn.</string>
+    <string name="err_image_picker_unavailable">Không tìm thấy ứng dụng chọn ảnh trên thiết bị.</string>
+    <string name="err_missing_username">Nhập tài khoản Garena của bạn.</string>
+    <string name="err_missing_password">Nhập mật khẩu Garena của bạn.</string>
+    <string name="err_missing_image">Chọn một ảnh đại diện trước đã.</string>
+    <string name="err_image_busy">Ảnh đang được xử lý. Chờ một chút nhé.</string>
+    <string name="err_captcha_empty">Nhập mã xác minh trước đã.</string>
+    <string name="err_captcha_wrong">Mã xác minh chưa đúng. Hãy nhập mã mới bên dưới.</string>
+    <string name="err_generic">Không thể đổi avatar. Vui lòng thử lại.</string>
+</resources>
+

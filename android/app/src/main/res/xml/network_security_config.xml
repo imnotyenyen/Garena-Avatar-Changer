@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">f.gxx.garenanow.com</domain>
+        <domain includeSubdomains="false">captcha.garena.com</domain>
+        <domain includeSubdomains="false">mconnect.gxx.garenanow.com</domain>
+    </domain-config>
+</network-security-config>
+
